@@ -2,6 +2,9 @@
 
 Landing page untuk **Nuva Dental**, klinik bedah mulut & implan digital. Dibangun dengan Next.js App Router (TypeScript), Tailwind CSS v4, GSAP + ScrollTrigger, dan Lenis.
 
+- **Production:** https://nuva-dental.vercel.app
+- **Repository:** https://github.com/Kawankita/nuva-dental
+
 Cakupan rilis ini adalah **Fase 1** sesuai `prd.md` / `agent.md`:
 
 - Navbar adaptif (transparan di atas hero → glass pill mengambang saat scroll di desktop; pill putih + drawer di mobile)
@@ -163,6 +166,14 @@ Selama pengembangan, build dan perilaku berikut sudah diverifikasi:
 
 ## Deployment
 
+Proyek sudah di-deploy ke Vercel sebagai project `nuva-dental`:
+
+- Production: https://nuva-dental.vercel.app
+- Alias lama tetap aktif: https://dental1-seven.vercel.app
+- Deploy ulang manual: `npx.cmd vercel@latest --prod --yes` dari root proyek.
+
+Auto-deploy dari push GitHub belum aktif karena project Vercel belum terhubung ke integrasi GitHub (perlu memasang GitHub App Vercel di https://github.com/apps/vercel lalu `vercel git connect https://github.com/Kawankita/nuva-dental.git`). Sampai saat itu, jalankan deploy manual atau hubungkan repositori lewat dashboard Vercel.
+
 Proyek kompatibel dengan Vercel atau hosting Next.js lain yang mendukung Route Handlers. Sebelum go-live:
 
 1. Isi semua variabel lingkungan di dashboard hosting (jangan commit `.env.local`).
@@ -170,3 +181,4 @@ Proyek kompatibel dengan Vercel atau hosting Next.js lain yang mendukung Route H
 3. Konfirmasi format nomor WhatsApp klinik (`wa.me` memakai format `628…`) dan nomor telepon.
 4. Bila perlu notifikasi booking, arahkan `BOOKING_WEBHOOK_URL` ke endpoint (CRM, Google Apps Script, Make/Zapier, dsb.) dan pertimbangkan rate limit bersama untuk banyak instance.
 5. Perbarui `NEXT_PUBLIC_SITE_URL` ke domain final agar metadata, OG image, dan JSON-LD benar.
+6. Setelah mengganti placeholder atau domain, deploy ulang ke production.
