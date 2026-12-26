@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Nuva Dental — Design Tokens
+   Source of truth: desain.md §9. Every component reads from these variables.
+   ========================================================================== */
+
+:root {
+  /* === Colors: Brand & Accent === */
+  --color-accent-lime: #c4ea6f;
+  --color-accent-lime-hover: #b4de5a;
+  --color-accent-lime-active: #a3cf47;
+  --color-accent-lime-disabled: #e2e8d5;
+
+  /* === Colors: Neutral & Text === */
+  --color-text-primary: #1e1e1e;
+  --color-text-secondary: #8a8a8a;
+  --color-text-secondary-accessible: #666666;
+  --color-text-inverse: #ffffff;
+  --color-text-hero-muted: rgba(255, 255, 255, 0.72);
+
+  /* === Colors: Surfaces === */
+  --color-bg-page: #ffffff;
+  --color-bg-section: #efefef;
+  --color-bg-card: #ffffff;
+  --color-bg-chip: #e4e4e4;
+  --color-bg-dark: #1e1e1e;
+  --color-hero-grad-start: #bdbdbd;
+  --color-hero-grad-end: #d6d6d6;
+
+  /* === Colors: Glass & Borders === */
+  --color-glass-light-bg: rgba(255, 255, 255, 0.36);
+  --color-glass-light-border: rgba(255, 255, 255, 0.48);
+  --color-glass-dark-bg: rgba(24, 24, 24, 0.56);
+  --color-glass-dark-border: rgba(255, 255, 255, 0.14);
+  --color-border-subtle: rgba(30, 30, 30, 0.08);
+  --color-ring-concentric: rgba(30, 30, 30, 0.05);
+  --color-watermark: rgba(255, 255, 255, 0.75);
+
+  /* === Colors: Extended component states (derived from desain.md §6) === */
+  --color-icon-disabled: #a3a3a3;
+  --color-glass-pill-bg: rgba(255, 255, 255, 0.25);
+  --color-glass-pill-bg-hover: rgba(255, 255, 255, 0.55);
+  --color-glass-pill-border: rgba(255, 255, 255, 0.45);
+  --color-glass-pill-border-hover: rgba(255, 255, 255, 0.8);
+  --color-glass-pill-disabled-bg: rgba(255, 255, 255, 0.15);
+  --color-glass-pill-disabled-text: rgba(30, 30, 30, 0.4);
+  --color-glass-pill-disabled-border: rgba(255, 255, 255, 0.2);
+  --color-scrim-ink: rgba(16, 16, 16, 0.88);
+  --color-focus-ring: #1e1e1e;
+
+  /* === Typography === */
+  --font-sans: var(--font-onest), "Onest", "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  --text-h1-desktop: 56px;
+  --text-h1-mobile: 32px;
+  --text-h2-desktop: 40px;
+  --text-h2-mobile: 26px;
+  --text-h3-desktop: 20px;
+  --text-h3-mobile: 17px;
+  --text-body-lg: 16px;
+  --text-body: 15px;
+  --text-body-sm: 13px;
+  --text-badge: 12px;
+
+  --tracking-tight: -0.03em;
+  --tracking-heading: -0.025em;
+  --tracking-normal: 0em;
+
+  /* === Spacing & Layout === */
+  --container-max: 1360px;
+  --section-gap-desktop: 12px;
+  --section-gap-mobile: 8px;
+  --section-pad-y-desktop: 64px;
+  --section-pad-x-desktop: 48px;
+  --section-pad-y-mobile: 40px;
+  --section-pad-x-mobile: 20px;
+
+  /* === Border Radius === */
+  --radius-section-desktop: 32px;
+  --radius-section-mobile: 24px;
+  --radius-card-photo: 24px;
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+
+  /* === Shadows & Effects === */
+  --shadow-card: 0 4px 20px rgba(30, 30, 30, 0.04);
+  --shadow-badge: 0 8px 24px rgba(30, 30, 30, 0.08);
+  --shadow-cta-bar: 0 12px 32px rgba(30, 30, 30, 0.16);
+  --shadow-lime-hover: 0 6px 20px rgba(196, 234, 111, 0.45);
+  --blur-glass: 12px;
+  --glow-lime-radial: radial-gradient(
+    circle,
+    rgba(196, 234, 111, 0.55) 0%,
+    rgba(196, 234, 111, 0.22) 42%,
+    rgba(196, 234, 111, 0) 72%
+  );
+
+  /* === Motion === */
+  --duration-fast: 200ms;
+  --duration-base: 350ms;
+  --duration-slow: 500ms;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-subtle: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+  /* === Extended: Hero studio gradient & readable scrims === */
+  --hero-gradient: radial-gradient(
+    120% 120% at 82% 42%,
+    #e4e4e4 0%,
+    var(--color-hero-grad-end) 32%,
+    var(--color-hero-grad-start) 70%,
+    #9c9c9c 100%
+  );
+  --hero-scrim-desktop: linear-gradient(
+    96deg,
+    rgba(14, 14, 14, 0.9) 0%,
+    rgba(18, 18, 18, 0.8) 24%,
+    rgba(20, 20, 20, 0.58) 40%,
+    rgba(22, 22, 22, 0.24) 56%,
+    rgba(22, 22, 22, 0) 72%
+  );
+  --hero-scrim-mobile: linear-gradient(
+    180deg,
+    rgba(14, 14, 14, 0.88) 0%,
+    rgba(18, 18, 18, 0.72) 38%,
+    rgba(20, 20, 20, 0.44) 62%,
+    rgba(20, 20, 20, 0) 88%
+  );
+
+  /* === Extended: Elevation for interactive glass & cards === */
+  --shadow-card-lift: 0 18px 44px rgba(30, 30, 30, 0.14);
+  --shadow-modal: 0 32px 80px rgba(16, 16, 16, 0.28);
+}
